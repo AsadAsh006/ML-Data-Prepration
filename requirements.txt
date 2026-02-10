@@ -4,3 +4,4 @@ seaborn
 matplotlib
 chardet
 xlsxwriter
+scikit-learn
