@@ -52,7 +52,7 @@ class CSVMerger:
             self.merged_df = pd.concat(dfs, axis=axis, ignore_index=ignore_index)
             return self.merged_df
         except Exception as e:
-            st.error(f"❌ Error concatenating dataframes: {str(e)}")
+            st.error(f" Error concatenating dataframes: {str(e)}")
             return None
     
     def merge_dataframes(self, left_idx, right_idx, on=None, left_on=None, right_on=None, how='inner', suffixes=('_x', '_y')):
